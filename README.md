@@ -74,6 +74,12 @@
 
 ### Featured Projects
 
+**🛡️ [PatchPilot — Automated AWS Vulnerability Remediation](https://github.com/harshala117/aws-vuln-autofix-pipeline)** · Latest project
+An event-driven DevSecOps pipeline that detects container vulnerabilities, automatically opens remediation pull requests, validates fixes through CI/CD, and deploys to Amazon ECS with human approval for production.
+In a controlled end-to-end test, critical findings fell from **17 to 0**, high-severity findings decreased by **84.6%**, and detection-to-PR time was approximately **65 seconds**.
+`AWS Inspector` · `EventBridge` · `Lambda` · `ECS` · `Python` · `Terraform` · `Docker` · `GitHub Actions`
+[Architecture and source code](https://github.com/harshala117/aws-vuln-autofix-pipeline) · [Validation results](https://github.com/harshala117/aws-vuln-autofix-pipeline/blob/main/docs/fix-log.md)
+
 **🛡️ [VendorShield — Vendor Risk AI Agent](https://vendor-shield.netlify.app)**
 An agentic system that assesses third-party vendor risk end to end. LangGraph handles multi-step
 orchestration, Pinecone backs the retrieval layer, and MCP exposes the agent's tools to external
